@@ -30,7 +30,7 @@ nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--
 nav .w{display:flex;align-items:center;gap:28px}
 nav .me{flex:none;color:#fff;font-weight:700;font-stretch:112%;text-decoration:none;display:flex;gap:10px;align-items:center;margin-right:auto}
 nav .me::before{content:"";width:13px;height:13px;background:var(--gold);transform:rotate(45deg)}
-nav .ls{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none}
+nav .ls{display:flex;gap:clamp(15px,1.75vw,26px);overflow-x:auto;scrollbar-width:none}
 nav .ls a{flex:none;color:#dfe7fb;text-decoration:none;padding:18px 0 15px;font-weight:500;font-size:15px;border-bottom:3px solid transparent;transition:border-color .25s,color .25s}
 nav .ls a:hover,nav .ls a.on{color:#fff;border-color:var(--gold)}
 #bar{height:3px;background:var(--gold);transform-origin:0 0;transform:scaleX(0)}
@@ -121,13 +121,14 @@ dl{margin:0}dt{font-weight:700;margin-top:18px}dt:first-child{margin-top:0}dd{ma
 .end .mail{font-weight:700;font-stretch:108%;font-size:clamp(23px,3.7vw,44px);line-height:1.2;overflow-wrap:anywhere}
 .ids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:44px}.ids a{display:block;background:#fff;border-radius:6px;padding:16px 18px;text-decoration:none;font-size:15px;line-height:1.4;overflow-wrap:anywhere;transition:transform .25s}.ids a:hover{transform:translateY(-4px)}.ids b{display:block;font-size:18px}
 footer{background:var(--blue);color:#fff;padding-block:22px calc(22px + env(safe-area-inset-bottom,0px));font-size:14.5px}
+@media(min-width:1001px) and (max-width:1200px){nav .me{display:none}}
 @media(max-width:1000px){.ap,.bk{grid-template-columns:repeat(2,minmax(0,1fr))}.path{grid-template-columns:repeat(3,minmax(0,1fr))}nav .me{display:none}.th a{grid-template-columns:minmax(0,1fr);grid-template-rows:1fr 230px}.th div{padding:24px}}
 @media(max-width:820px){.gb{grid-template-columns:minmax(0,1fr)}.jr{grid-template-columns:minmax(0,1fr)}.jr a{flex-direction:row;gap:36px}.jr img{width:34%;flex:none;align-self:flex-start;margin:0 0 10px}.two,.lab .w{grid-template-columns:minmax(0,1fr)}.aw li{grid-column:span 3}.fig{height:500px}}
 @media(max-width:600px){.sc button{padding:8px 10px;font-size:15px;white-space:nowrap}.ap{grid-template-columns:minmax(0,1fr)}.ap svg{max-width:260px}.bk{gap:32px 20px}.bk b{font-size:15.5px;overflow-wrap:break-word}.gr li{grid-template-columns:minmax(0,1fr);gap:6px}.jr a{flex-direction:column;gap:28px}.jr img{width:min(76%,290px)}.path{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .w,.th,.cols{grid-template-columns:minmax(0,1fr)}.hero .t{padding-block:40px 0}.fig{height:430px}.num .w,.ids{grid-template-columns:repeat(2,minmax(0,1fr))}.num .w>div:first-child{grid-column:1/-1}.aw li{grid-column:span 6;min-height:130px}.pub li{grid-template-columns:minmax(0,1fr);gap:2px}#p li{grid-template-columns:20px minmax(0,1fr);gap:2px 10px}#p li>div{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head><body>
-<nav data-k aria-label="Sections"><div class="g"><div class="w"><a class="me" href="#top">M. Ammar Naufal</a><div class="ls"><a href="#about">About</a><a href="#research">Research</a><a href="#lab">Van Hiele</a><a href="#innovation">Innovation</a><a href="#books">Books</a><a href="#publications">Publications</a><a href="#journals">Journals</a><a href="#recognition">Recognition</a><a href="#contact">Contact</a></div></div></div><div id="bar"></div></nav>
+<nav data-k aria-label="Sections"><div class="g"><div class="w"><a class="me" href="#top">M. Ammar Naufal</a><div class="ls"><a href="#about">About</a><a href="#research">Research</a><a href="#lab" lang="id">Konsep Berpikir Geometri</a><a href="#innovation">Innovation</a><a href="#books">Books</a><a href="#publications">Publications</a><a href="#journals">Journals</a><a href="#recognition">Recognition</a><a href="#contact">Contact</a></div></div></div><div id="bar"></div></nav>
 <header data-k id="top" class="hero g"><canvas id="cv" aria-hidden="true"></canvas><div class="w">
 <div class="t"><h1><small>Assoc. Prof.</small> Muhammad Ammar Naufal<small>, M.Ed., Ph.D.</small></h1>
 <p class="role">Associate Professor of Mathematics Education<br>Universitas Negeri Makassar, Indonesia</p>
